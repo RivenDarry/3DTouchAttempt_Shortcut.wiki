@@ -1,0 +1,2 @@
+Welcome to the 3DTouchAttempt_Shortcut wiki!
+我不知道wiki是什么东东，只是好奇的试试，这个网页会生成一个网页链接吗？如果真是这样的话岂不是可以用它来制作一个网站了😊
